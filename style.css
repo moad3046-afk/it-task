@@ -1,0 +1,36 @@
+header{background-color:dimgray; padding:6px ;}
+header h1{text-align: center; color:blanchedalmond;}
+nav{background-color: dimgray;  text-align: center;  padding:4px ;}
+nav a{color: blanchedalmond ;text-decoration: none; margin: 5px;}
+a:hover,a:active{ color:black;}
+.h1home{background-color:lightslategray;color:black;}
+.h3home{font-family:'Times New Roman', Times, serif; font-size: xx-large;}
+body{margin: 0;padding: 0;display: flex;flex-direction: column; font-family: Arial, Helvetica, sans-serif;}
+main{flex: 1;display: flex;flex-direction: column;align-items: center;padding: 30px;min-height: 60vh;}
+footer{background-color: dimgray;color: blanchedalmond;text-align: center;padding: 15px;width: 100%;margin-top:auto ;}
+form{max-width: 800px;margin:auto;padding: 20px;background-color:beige;width:100%;}
+input{width: 100%;padding: 10px 0;margin: 3px 0;border: 1px solid; }
+caption{font-size: 30px;font-weight: bold;margin-bottom: 15px;text-transform: uppercase;}
+table{width: 95%;margin: 30px auto; border-collapse: collapse;max-width: 1200px;}
+th,td{border: 1px solid black;padding: 12px;text-align: center;}
+.phome{font-family:'Times New Roman', Times, serif; font-size: xx-large;}
+.p2home{font-family:'Times New Roman', Times, serif; font-size: xx-large;}
+img {max-width: 100%; height: auto;}
+body {overflow-x: hidden;}
+@media (max-width: 768px) {
+
+  nav { display: flex; flex-direction: column; align-items: center;}
+  nav a { display: block; margin: 8px 0;}
+  h1 {font-size: 20px;}
+  .hhome {font-size:18px;}
+  .phone, .p2home { font-size: 16px; }
+  main {padding: 10px;}
+  input { font-size: 14px;}
+  table { display: block; overflow-x: auto; }  
+}
+@media (max-width: 1024px) {
+
+  nav a {margin: 5px; font-size: 14px;}
+  main { padding: 15px;}
+  table { font-size: 14px;}
+}
